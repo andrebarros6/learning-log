@@ -54,7 +54,7 @@ Getting real output from the chat products.
 | 2 | Prompting as engineering | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-02-prompting-as-engineering) |
 | 3 | Structured outputs | Chat, then script | [Exercise](https://github.com/andrebarros6/learning-log-03-structured-outputs) |
 | 4 | Reusable setup | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-04-reusable-setup) |
-| 5 | Context engineering | Inside Claude | — |
+| 5 | Context engineering | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-05-context-engineering) |
 
 ### Track 2 — Coding with agents
 
