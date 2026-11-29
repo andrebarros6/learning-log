@@ -62,7 +62,7 @@ Handing real work to a coding agent, and reviewing what comes back.
 
 | # | Issue | Kind | Exercise |
 |---|---|---|---|
-| 6 | First real task | Inside Claude | — |
+| 6 | First real task | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-06-first-real-task) |
 | 7 | CLAUDE.md | Inside Claude | — |
 | 8 | Plan before code | Inside Claude | — |
 | 9 | Review loops | Inside Claude | — |
