@@ -65,7 +65,7 @@ Handing real work to a coding agent, and reviewing what comes back.
 | 6 | First real task | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-06-first-real-task) |
 | 7 | CLAUDE.md | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-07-claude-md) |
 | 8 | Plan before code | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-08-plan-before-code) |
-| 9 | Review loops | Inside Claude | — |
+| 9 | Review loops | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-09-review-loops) |
 | 10 | What not to delegate | Inside Claude | — |
 | 11 | Long tasks | Inside Claude | — |
 
@@ -125,7 +125,7 @@ Scheduled, persistent, and bounded — the ones you aren't watching.
 | Kind | What you do | How you check your work |
 |---|---|---|
 | **Script** | Run code that calls the API, in a terminal | `pytest` |
-| **Inside Claude** | Work in Claude or Claude Code, keeping a log as you go | Your log against the solution branch |
+| **Inside Claude** | Work in Claude or Claude Code, or check what an agent built, keeping a log as you go | Your log against the solution branch |
 | **Written** | Argue a decision on paper — no tool | Your reasoning, written down |
 
 More than half are scripts, and that's deliberate rather than drift. Some things only the API will tell you (issue 1 counts tokens, which the chat window never shows). Evals are scripts by nature. And from issue 21 the course drops below the products to the API on purpose — issue 20 is where you decide whether to follow. From issue 12 on, you're encouraged to drive the scripts with Claude Code: ask it to build the thing, then check what it built.
