@@ -66,7 +66,7 @@ Handing real work to a coding agent, and reviewing what comes back.
 | 7 | CLAUDE.md | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-07-claude-md) |
 | 8 | Plan before code | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-08-plan-before-code) |
 | 9 | Review loops | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-09-review-loops) |
-| 10 | What not to delegate | Inside Claude | — |
+| 10 | What not to delegate | Inside Claude | [Exercise](https://github.com/andrebarros6/learning-log-10-what-not-to-delegate) |
 | 11 | Long tasks | Inside Claude | — |
 
 ### Track 3 — Knowing it worked
